@@ -1,0 +1,6 @@
+Dataset Description :
+
+Name : 📚 Students Performance Dataset 📚 
+Author : Rabie El Kharoua
+Available ai : Kaggle
+Link : https://www.kaggle.com/datasets/rabieelkharoua/students-performance-dataset
